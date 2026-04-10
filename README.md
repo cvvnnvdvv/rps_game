@@ -1,4 +1,5 @@
 # rps_game
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+Flutter剪刀石頭布遊戲，包含動畫與比分系統。
+>>>>>>> 094f755d8270a1f319f29875bba609271bff9272
